@@ -1,0 +1,186 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: white;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.clock {
+  position: relative;
+  width: 100%;
+  max-width: 1600px;
+  height: min(82vh, 850px);
+  min-height: 560px;
+  background: #282c34;
+  border: 1px solid #484d57;
+  border-radius: 12px;
+  color: white;
+  overflow: hidden;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Year in the top-left corner */
+.year-label {
+  position: absolute;
+  top: 35px;
+  left: 35px;
+  font-size: 36px;
+  z-index: 5;
+}
+
+.year-label span {
+  font-size: 15px;
+}
+
+/* Month in the bottom-right corner */
+.month-label {
+  position: absolute;
+  right: 35px;
+  bottom: 35px;
+  font-size: 34px;
+  z-index: 5;
+}
+
+/* Circular clock */
+.dial {
+  --dial-size: min(78vmin, 820px);
+
+  position: absolute;
+  width: var(--dial-size);
+  height: var(--dial-size);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* Labels positioned around the clock */
+.ring-label {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  white-space: nowrap;
+  color: #858991;
+  font-size: 11px;
+  pointer-events: none;
+  transform-origin: center;
+}
+
+/* Different distances for each circular ring */
+.ring-month {
+  --radius: calc(var(--dial-size) * 0.13);
+  font-size: 12px;
+}
+
+.ring-weekday {
+  --radius: calc(var(--dial-size) * 0.20);
+  font-size: 12px;
+}
+
+.ring-day {
+  --radius: calc(var(--dial-size) * 0.27);
+  font-size: 10px;
+}
+
+.ring-hour {
+  --radius: calc(var(--dial-size) * 0.34);
+  font-size: 10px;
+}
+
+.ring-minute {
+  --radius: calc(var(--dial-size) * 0.41);
+  font-size: 8px;
+}
+
+.ring-second {
+  --radius: calc(var(--dial-size) * 0.47);
+  font-size: 8px;
+}
+
+/* Highlight the current values */
+.ring-label.active {
+  color: white;
+  font-weight: bold;
+  animation: glow 1s ease-in-out infinite;
+}
+
+/* Current date and time in the center */
+.center-display {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  width: 90%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+
+  padding: 12px;
+  border-radius: 30px;
+  background: #282c34;
+  box-shadow: 0 0 25px #282c34;
+
+  color: white;
+  font-size: clamp(11px, 1.3vw, 16px);
+  white-space: nowrap;
+  z-index: 4;
+}
+
+/* Animation */
+@keyframes glow {
+  0%, 100% {
+    text-shadow: 0 0 2px white;
+  }
+
+  50% {
+    text-shadow: 0 0 10px white;
+  }
+}
+
+/* Responsive design */
+@media (max-width: 700px) {
+  .app {
+    padding: 10px;
+  }
+
+  .clock {
+    min-height: 600px;
+  }
+
+  .dial {
+    --dial-size: min(90vw, 560px);
+  }
+
+  .year-label {
+    top: 20px;
+    left: 18px;
+    font-size: 25px;
+  }
+
+  .month-label {
+    right: 18px;
+    bottom: 20px;
+    font-size: 25px;
+  }
+
+  .center-display {
+    flex-wrap: wrap;
+    white-space: normal;
+    width: 85%;
+    font-size: 12px;
+    gap: 7px;
+  }
+}

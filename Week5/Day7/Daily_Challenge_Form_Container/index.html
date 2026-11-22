@@ -1,0 +1,297 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sample Form</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 5px;
+            font-family: Arial, sans-serif;
+        }
+
+        .form-header {
+            background-color: #383536;
+            color: white;
+            padding: 1px 12px;
+        }
+
+        .form-body {
+            background-color: #e1b989;
+            padding: 12px;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        .form-body > input {
+            width: 50%;
+            height: 34px;
+            margin-bottom: 17px;
+            padding: 5px;
+        }
+
+        .gender {
+            display: flex;
+            flex-direction: column;
+            margin-top: 18px;
+        }
+
+        .gender label,
+        .dietary label {
+            font-size: 17px;
+        }
+
+        .destination {
+            margin-top: 8px;
+            margin-bottom: 25px;
+        }
+
+        .destination select {
+            display: block;
+            margin-top: 5px;
+        }
+
+        .dietary {
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 35px;
+        }
+
+        button {
+            padding: 12px 28px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .result {
+            background-color: #20595a;
+            color: white;
+            margin-top: 20px;
+            padding: 18px 22px;
+            border-radius: 8px;
+            min-height: 400px;
+        }
+
+        .result h2 {
+            font-size: 24px;
+            margin-bottom: 35px;
+        }
+
+        .result p {
+            font-size: 19px;
+            margin-bottom: 25px;
+        }
+
+        .restrictions {
+            margin-left: 10px;
+        }
+
+        .restrictions p {
+            font-size: 17px;
+            margin: 5px 0;
+        }
+
+        @media (max-width: 700px) {
+            .form-body > input {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- FORM -->
+        <form id="travelForm">
+
+            <div class="form-header">
+                <h1>Sample form</h1>
+            </div>
+
+            <div class="form-body">
+
+                <input
+                    type="text"
+                    name="firstName"
+                    id="firstName"
+                    placeholder="First Name"
+                >
+
+                <input
+                    type="text"
+                    name="lastName"
+                    id="lastName"
+                    placeholder="Last Name"
+                >
+
+                <input
+                    type="number"
+                    name="age"
+                    id="age"
+                    placeholder="Age"
+                >
+
+                <!-- Gender -->
+                <div class="gender">
+                    <label>
+                        <input type="radio" name="gender" value="male">
+                        Male
+                    </label>
+
+                    <label>
+                        <input type="radio" name="gender" value="female">
+                        Female
+                    </label>
+                </div>
+
+                <!-- Destination -->
+                <div class="destination">
+                    <strong>Select your destination</strong>
+
+                    <select name="destination" id="destination">
+                        <option value="">-- Please Choose a destination --</option>
+                        <option value="Japan">Japan</option>
+                        <option value="Brazil">Brazil</option>
+                        <option value="Thailand">Thailand</option>
+                        <option value="Canada">Canada</option>
+                    </select>
+                </div>
+
+                <!-- Dietary restrictions -->
+                <div class="dietary">
+                    <strong>Dietary restrictions:</strong>
+
+                    <label>
+                        <input type="checkbox" name="nutsFree">
+                        Nuts free
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="lactoseFree">
+                        Lactose free
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="vegan">
+                        Vegan
+                    </label>
+                </div>
+
+                <button type="submit">Submit</button>
+
+            </div>
+        </form>
+
+        <!-- ENTERED INFORMATION -->
+        <div class="result">
+
+            <h2>Entered information:</h2>
+
+            <p><em>Your name:</em> <span id="displayName"></span></p>
+
+            <p><em>Your age:</em> <span id="displayAge"></span></p>
+
+            <p><em>Your gender:</em> <span id="displayGender"></span></p>
+
+            <p><em>Your destination:</em> <span id="displayDestination"></span></p>
+
+            <p><em>Your dietary restrictions:</em></p>
+
+            <div class="restrictions">
+                <p>**Nuts free : <span id="displayNuts">No</span></p>
+                <p>**Lactose free : <span id="displayLactose">No</span></p>
+                <p>**Vegan meal : <span id="displayVegan">No</span></p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script>
+
+        // Get the form
+        const form = document.getElementById("travelForm");
+
+        // Function to display entered information
+        function handleChange() {
+
+            const firstName = document.getElementById("firstName").value;
+            const lastName = document.getElementById("lastName").value;
+            const age = document.getElementById("age").value;
+            const destination = document.getElementById("destination").value;
+
+            const gender = document.querySelector(
+                'input[name="gender"]:checked'
+            );
+
+            const nutsFree = document.querySelector(
+                'input[name="nutsFree"]'
+            ).checked;
+
+            const lactoseFree = document.querySelector(
+                'input[name="lactoseFree"]'
+            ).checked;
+
+            const vegan = document.querySelector(
+                'input[name="vegan"]'
+            ).checked;
+
+            // Update information
+            document.getElementById("displayName").textContent =
+                firstName + " " + lastName;
+
+            document.getElementById("displayAge").textContent = age;
+
+            document.getElementById("displayGender").textContent =
+                gender ? gender.value : "";
+
+            document.getElementById("displayDestination").textContent =
+                destination;
+
+            // Checkbox values using ternary operator
+            document.getElementById("displayNuts").textContent =
+                nutsFree ? "Yes" : "No";
+
+            document.getElementById("displayLactose").textContent =
+                lactoseFree ? "Yes" : "No";
+
+            document.getElementById("displayVegan").textContent =
+                vegan ? "Yes" : "No";
+        }
+
+        // Listen to changes in the form
+        form.addEventListener("input", handleChange);
+        form.addEventListener("change", handleChange);
+
+        // Submit form
+        form.addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            const formData = new FormData(form);
+            const params = new URLSearchParams(formData);
+
+            // Add entered data to URL
+            const newUrl =
+                window.location.pathname + "?" + params.toString();
+
+            window.history.pushState({}, "", newUrl);
+
+            handleChange();
+
+        });
+
+    </script>
+
+</body>
+</html>

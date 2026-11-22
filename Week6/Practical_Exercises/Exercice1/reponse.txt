@@ -1,0 +1,60 @@
+1. Simulation 1 : Avant la modification
+Question :
+
+« Je veux créer une API REST avec Node.js et Express. Comment organiser mon projet et quelles sont les étapes pour créer les routes CRUD ? »
+
+Réponse :
+
+Pour créer une API REST avec Node.js et Express, voici les étapes :
+1. Installer Node.js et Express.
+2. Initialiser le projet avec npm init -y.
+3. Installer Express avec npm install express.
+4. Créer un fichier server.js.
+5. Définir les routes CRUD :
+   - GET : récupérer les données.
+   - POST : ajouter des données.
+   - PUT : modifier des données.
+   - DELETE : supprimer des données.
+6. Tester les routes avec Postman.
+7. Connecter une base de données si nécessaire.
+2. Simulation 2 : Après la modification
+Instructions du système :
+- Réponses courtes.
+- Langage simple.
+- Poser une question si nécessaire.
+- Ne pas inventer de politiques d'entreprise.
+Question : Identique à la première simulation.
+
+Réponse :
+
+Pour créer ton API REST :
+1. Installe Express avec npm install express.
+2. Crée un fichier server.js.
+3. Configure Express.
+4. Crée quatre routes :
+   - GET : lire.
+   - POST : ajouter.
+   - PUT : modifier.
+   - DELETE : supprimer.
+5. Teste avec Postman.
+Question : Souhaites-tu utiliser une base de données comme MongoDB ou PostgreSQL ?
+3. Comparaison
+Avant	Après
+Réponse plus détaillée	Réponse plus courte
+Explications générales	Explications simples
+Pas de clarification	Question sur la base de données
+Plusieurs étapes détaillées	Étapes essentielles
+
+3. Comparaison
+Avant la modification du System Prompt, la réponse était plus détaillée et présentait plusieurs étapes 
+pour créer une API REST avec Node.js et Express. Elle donnait des explications générales sans demander 
+de précisions supplémentaires. Après la modification, la réponse est devenue plus courte, plus simple
+et plus directe. Elle utilise un langage facile à comprendre et pose une question de clarification
+concernant le choix de la base de données (MongoDB ou PostgreSQL). Ainsi, la modification du System 
+Prompt améliore la clarté des réponses, facilite leur compréhension et permet de mieux répondre aux
+besoins de l'utilisateur.
+
+4. Conclusion
+La modification du System Prompt rend les réponses plus courtes, plus claires et plus adaptées aux besoins
+ de l'utilisateur. Elle encourage également le modèle à demander des précisions plutôt que de faire des 
+ suppositions.

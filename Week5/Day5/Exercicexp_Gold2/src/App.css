@@ -1,0 +1,26 @@
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+h1 {
+  font-size: 28px;
+}
+
+form div {
+  margin-bottom: 15px;
+}
+
+label {
+  display: inline-block;
+}
+
+input {
+  width: 180px;
+  padding: 2px;
+}
+
+button {
+  cursor: pointer;
+}

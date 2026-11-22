@@ -1,0 +1,129 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  padding: 5px;
+}
+
+.container {
+  width: 100%;
+}
+
+/* Form header */
+.form-header {
+  background-color: #383536;
+  color: white;
+  padding: 1px 12px;
+}
+
+.form-header h1 {
+  font-size: 30px;
+}
+
+/* Form body */
+.form-body {
+  background-color: #e1b989;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.form-body > input {
+  width: 50%;
+  height: 34px;
+  margin-bottom: 17px;
+  padding: 5px;
+  font-size: 15px;
+}
+
+.gender {
+  display: flex;
+  flex-direction: column;
+  margin-top: 18px;
+  margin-bottom: 8px;
+}
+
+.gender label,
+.dietary label {
+  font-size: 17px;
+  cursor: pointer;
+}
+
+.destination {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-bottom: 25px;
+}
+
+.destination select {
+  padding: 3px;
+  font-size: 14px;
+  width: fit-content;
+}
+
+.dietary {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 35px;
+}
+
+.dietary strong {
+  margin-bottom: 5px;
+}
+
+.form-body button {
+  padding: 12px 28px;
+  font-weight: bold;
+  cursor: pointer;
+  border: 1px solid #999;
+  border-radius: 4px;
+  background: #eee;
+}
+
+/* Results */
+.result {
+  background-color: #20595a;
+  color: white;
+  margin-top: 20px;
+  padding: 18px 22px;
+  border-radius: 8px;
+  min-height: 400px;
+}
+
+.result h2 {
+  font-size: 24px;
+  margin-bottom: 35px;
+}
+
+.result p {
+  font-size: 19px;
+  margin-bottom: 25px;
+}
+
+.result em {
+  color: #e6e6e6;
+}
+
+.restrictions {
+  margin-left: 10px;
+}
+
+.restrictions p {
+  font-size: 17px;
+  margin: 5px 0;
+}
+
+@media (max-width: 700px) {
+  .form-body > input {
+    width: 100%;
+  }
+}

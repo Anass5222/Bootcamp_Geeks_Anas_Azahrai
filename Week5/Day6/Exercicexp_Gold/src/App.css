@@ -1,0 +1,9 @@
+
+.app {
+  padding: 20px;
+}
+
+.app button {
+  font-size: 30px;
+  cursor: pointer;
+}
