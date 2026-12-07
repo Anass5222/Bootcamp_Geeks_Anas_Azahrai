@@ -1,0 +1,79 @@
+.autocomplete-wrapper {
+  max-width: 520px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  font-family: Arial, sans-serif;
+}
+
+.autocomplete-card {
+  background: #f4f4f4;
+  border: 1px solid #d4d4d8;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.autocomplete-body {
+  padding: 24px 20px 20px;
+}
+
+.autocomplete-body h1 {
+  margin: 0 0 20px;
+  text-align: center;
+  font-size: 26px;
+}
+
+.autocomplete-body input {
+  width: 100%;
+  box-sizing: border-box;
+  height: 44px;
+  padding: 0 12px;
+  font-size: 15px;
+  border: 1px solid #d4d4d8;
+  border-radius: 4px;
+}
+
+.autocomplete-body input:focus {
+  outline: 2px solid #111827;
+  border-color: transparent;
+}
+
+.autocomplete-list {
+  list-style: none;
+  margin: 14px 0 0;
+  padding: 10px 4px 0 0;
+  border-top: 1px solid #d4d4d8;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.autocomplete-list li + li {
+  margin-top: 8px;
+}
+
+.autocomplete-item {
+  width: 100%;
+  min-height: 42px;
+  padding: 8px 16px;
+  background: #ececec;
+  border: 1px solid #d4d4d8;
+  border-left: 10px solid #f6c927;
+  border-radius: 3px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.autocomplete-item:hover {
+  background: #e2e2e2;
+}
+
+.autocomplete-footer {
+  background: #f6c927;
+  border-top: 1px solid #e0b416;
+  padding: 10px 16px;
+  text-align: center;
+  font-size: 15px;
+  font-weight: 500;
+}

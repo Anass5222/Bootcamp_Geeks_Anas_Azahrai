@@ -1,0 +1,4 @@
+Flask
+anthropic
+python-dotenv
+pydantic>=2,<3

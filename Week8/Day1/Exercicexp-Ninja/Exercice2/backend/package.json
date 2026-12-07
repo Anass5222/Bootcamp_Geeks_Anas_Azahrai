@@ -1,0 +1,13 @@
+{
+  "name": "exercise2-backend",
+  "version": "1.0.0",
+  "description": "Express backend for Exercise 2",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.1.0"
+  }
+}

@@ -1,0 +1,15 @@
+
+{
+  "A104": {
+    "order_id": "A104",
+    "status": "shipped",
+    "estimated_delivery": "2026-12-03",
+    "tracking_number": "TRACK-A104"
+  },
+  "A205": {
+    "order_id": "A205",
+    "status": "processing",
+    "estimated_delivery": "2026-12-07",
+    "tracking_number": null
+  }
+}

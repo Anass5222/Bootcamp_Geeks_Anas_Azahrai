@@ -1,0 +1,13 @@
+{
+  "name": "express-react-form",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "server": "cd server && npx nodemon server.js",
+    "client": "cd client && npm start",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

@@ -1,7 +1,0 @@
-conclusion:
-
-The chatbot does not remember previous messages because each request is processed independently. The React 
-application sends only the current message to Flask, and the Flask server does not store conversation 
-history. Therefore, when the user asks for the order number again, the server cannot remember A104. 
-To solve this problem, we need to implement conversation memory using sessions, a database, 
-or conversation history.

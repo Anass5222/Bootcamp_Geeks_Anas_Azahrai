@@ -1,0 +1,6 @@
+{
+  "name": "React Autocomplete Search",
+  "description": "Interactive React class-component country autocomplete search with live suggestion filtering and selection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

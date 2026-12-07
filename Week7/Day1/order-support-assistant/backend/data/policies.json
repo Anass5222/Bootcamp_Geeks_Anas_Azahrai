@@ -1,0 +1,13 @@
+
+{
+  "delivery_late": {
+    "title": "Delayed delivery policy",
+    "instructions": [
+      "Check the latest tracking information.",
+      "Compare the delivery date with the estimated delivery date.",
+      "Contact customer support if the order is past its estimated delivery date.",
+      "Provide the order reference when contacting support."
+    ],
+    "notice": "Delivery dates are estimates and are not guaranteed."
+  }
+}
