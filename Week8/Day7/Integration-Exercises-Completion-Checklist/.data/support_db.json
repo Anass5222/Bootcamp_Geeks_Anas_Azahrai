@@ -1,0 +1,808 @@
+{
+  "conversations": {
+    "conv_8856fae4": {
+      "conversation_id": "conv_8856fae4",
+      "owner_id": "usr_ibrahim",
+      "revision": 4,
+      "created_at": "2026-12-07T23:53:17.256Z",
+      "updated_at": "2026-12-07T23:53:18.036Z",
+      "turns": [
+        {
+          "user": "Check order A104 and explain the relevant delivery-delay policy.",
+          "assistant": "Order A104 (Wireless Ergonomic Keyboard, USB-C Multiport Hub) is currently shipped via Northstar Parcel (tracking NS-904812) and is estimated to be delivered by Nov 18, 2026.\n\nShipping Policy (Delivery-Delay Policy): If an order arrives late or passes its estimated delivery date by more than 24 hours, contact support to open a carrier trace. Delays exceeding 5 business days past the estimate qualify for shipping-fee reimbursement or a replacement shipment.\n\nSupport Policy (Contacting Support): When contacting support about an order or delivery delay, include your order ID (such as A104), the email address used at checkout, and a brief description of the delivery or tracking issue so our team can verify ownership and open a carrier trace.",
+          "sources": [
+            {
+              "source_id": "ORD-A104",
+              "title": "Orders API",
+              "section": "Order Status",
+              "text": "Order A104 is currently shipped via Northstar Parcel (tracking NS-904812). Estimated delivery: Nov 18, 2026. Package departed regional sorting hub on Nov 15, 2026 and is currently in transit."
+            },
+            {
+              "source_id": "POL-DELAY-02",
+              "title": "Shipping Policy",
+              "section": "Delivery-Delay Policy",
+              "text": "If an order arrives late or passes its estimated delivery date by more than 24 hours, contact support to open a carrier trace. Delays exceeding 5 business days past the estimate qualify for shipping-fee reimbursement or a replacement shipment."
+            },
+            {
+              "source_id": "POL-SUPP-03",
+              "title": "Support Policy",
+              "section": "Contacting Support",
+              "text": "When contacting support about an order or delivery delay, include your order ID (such as A104), the email address used at checkout, and a brief description of the delivery or tracking issue so our team can verify ownership and open a carrier trace."
+            }
+          ],
+          "created_at": "2026-12-07T23:53:17.263Z"
+        },
+        {
+          "user": "What information should I include when contacting support?",
+          "assistant": "Order A104 (Wireless Ergonomic Keyboard, USB-C Multiport Hub) is currently shipped via Northstar Parcel (tracking NS-904812) and is estimated to be delivered by Nov 18, 2026.\n\nSupport Policy (Contacting Support): When contacting support about an order or delivery delay, include your order ID (such as A104), the email address used at checkout, and a brief description of the delivery or tracking issue so our team can verify ownership and open a carrier trace.\n\nShipping Policy (Delivery-Delay Policy): If an order arrives late or passes its estimated delivery date by more than 24 hours, contact support to open a carrier trace. Delays exceeding 5 business days past the estimate qualify for shipping-fee reimbursement or a replacement shipment.",
+          "sources": [
+            {
+              "source_id": "ORD-A104",
+              "title": "Orders API",
+              "section": "Order Status",
+              "text": "Order A104 is currently shipped via Northstar Parcel (tracking NS-904812). Estimated delivery: Nov 18, 2026. Package departed regional sorting hub on Nov 15, 2026 and is currently in transit."
+            },
+            {
+              "source_id": "POL-SUPP-03",
+              "title": "Support Policy",
+              "section": "Contacting Support",
+              "text": "When contacting support about an order or delivery delay, include your order ID (such as A104), the email address used at checkout, and a brief description of the delivery or tracking issue so our team can verify ownership and open a carrier trace."
+            },
+            {
+              "source_id": "POL-DELAY-02",
+              "title": "Shipping Policy",
+              "section": "Delivery-Delay Policy",
+              "text": "If an order arrives late or passes its estimated delivery date by more than 24 hours, contact support to open a carrier trace. Delays exceeding 5 business days past the estimate qualify for shipping-fee reimbursement or a replacement shipment."
+            }
+          ],
+          "created_at": "2026-12-07T23:53:17.686Z"
+        },
+        {
+          "user": "Check order A407.",
+          "assistant": "I cannot access order A407 because it is not associated with your account. I can only share details for orders owned by the signed-in user.",
+          "sources": [],
+          "created_at": "2026-12-07T23:53:18.036Z"
+        }
+      ]
+    },
+    "conv_bce9476a": {
+      "conversation_id": "conv_bce9476a",
+      "owner_id": "usr_ibrahim",
+      "revision": 2,
+      "created_at": "2026-12-07T23:53:18.144Z",
+      "updated_at": "2026-12-07T23:53:18.256Z",
+      "turns": [
+        {
+          "user": "Which order were we discussing?",
+          "assistant": "No order has been discussed in this conversation yet. Please provide an order ID (such as A104) so I can check it for you.",
+          "sources": [],
+          "created_at": "2026-12-07T23:53:18.256Z"
+        }
+      ]
+    },
+    "conv_a2246c68": {
+      "conversation_id": "conv_a2246c68",
+      "owner_id": "usr_ibrahim",
+      "revision": 1,
+      "created_at": "2026-12-07T23:53:32.405Z",
+      "updated_at": "2026-12-07T23:53:32.405Z",
+      "turns": []
+    },
+    "conv_f5a35048": {
+      "conversation_id": "conv_f5a35048",
+      "owner_id": "usr_ibrahim",
+      "revision": 1,
+      "created_at": "2026-12-07T23:54:11.085Z",
+      "updated_at": "2026-12-07T23:54:11.085Z",
+      "turns": []
+    },
+    "conv_9b1181ae": {
+      "conversation_id": "conv_9b1181ae",
+      "owner_id": "usr_ibrahim",
+      "revision": 1,
+      "created_at": "2026-12-07T23:54:19.815Z",
+      "updated_at": "2026-12-07T23:54:19.815Z",
+      "turns": []
+    },
+    "conv_8d46c796": {
+      "conversation_id": "conv_8d46c796",
+      "owner_id": "usr_ibrahim",
+      "revision": 1,
+      "created_at": "2026-12-07T23:54:36.923Z",
+      "updated_at": "2026-12-07T23:54:36.923Z",
+      "turns": []
+    },
+    "conv_d652c350": {
+      "conversation_id": "conv_d652c350",
+      "owner_id": "usr_ibrahim",
+      "revision": 4,
+      "created_at": "2026-12-07T23:54:54.418Z",
+      "updated_at": "2026-12-07T23:54:55.183Z",
+      "turns": [
+        {
+          "user": "Check order A104 and explain the relevant delivery-delay policy.",
+          "assistant": "Order A104 (Wireless Ergonomic Keyboard, USB-C Multiport Hub) is currently shipped via Northstar Parcel (tracking NS-904812) and is estimated to be delivered by Nov 18, 2026.\n\nShipping Policy (Delivery-Delay Policy): If an order arrives late or passes its estimated delivery date by more than 24 hours, contact support to open a carrier trace. Delays exceeding 5 business days past the estimate qualify for shipping-fee reimbursement or a replacement shipment.\n\nSupport Policy (Contacting Support): When contacting support about an order or delivery delay, include your order ID (such as A104), the email address used at checkout, and a brief description of the delivery or tracking issue so our team can verify ownership and open a carrier trace.",
+          "sources": [
+            {
+              "source_id": "ORD-A104",
+              "title": "Orders API",
+              "section": "Order Status",
+              "text": "Order A104 is currently shipped via Northstar Parcel (tracking NS-904812). Estimated delivery: Nov 18, 2026. Package departed regional sorting hub on Nov 15, 2026 and is currently in transit."
+            },
+            {
+              "source_id": "POL-DELAY-02",
+              "title": "Shipping Policy",
+              "section": "Delivery-Delay Policy",
+              "text": "If an order arrives late or passes its estimated delivery date by more than 24 hours, contact support to open a carrier trace. Delays exceeding 5 business days past the estimate qualify for shipping-fee reimbursement or a replacement shipment."
+            },
+            {
+              "source_id": "POL-SUPP-03",
+              "title": "Support Policy",
+              "section": "Contacting Support",
+              "text": "When contacting support about an order or delivery delay, include your order ID (such as A104), the email address used at checkout, and a brief description of the delivery or tracking issue so our team can verify ownership and open a carrier trace."
+            }
+          ],
+          "created_at": "2026-12-07T23:54:54.429Z"
+        },
+        {
+          "user": "What information should I include when contacting support?",
+          "assistant": "Order A104 (Wireless Ergonomic Keyboard, USB-C Multiport Hub) is currently shipped via Northstar Parcel (tracking NS-904812) and is estimated to be delivered by Nov 18, 2026.\n\nSupport Policy (Contacting Support): When contacting support about an order or delivery delay, include your order ID (such as A104), the email address used at checkout, and a brief description of the delivery or tracking issue so our team can verify ownership and open a carrier trace.\n\nShipping Policy (Delivery-Delay Policy): If an order arrives late or passes its estimated delivery date by more than 24 hours, contact support to open a carrier trace. Delays exceeding 5 business days past the estimate qualify for shipping-fee reimbursement or a replacement shipment.",
+          "sources": [
+            {
+              "source_id": "ORD-A104",
+              "title": "Orders API",
+              "section": "Order Status",
+              "text": "Order A104 is currently shipped via Northstar Parcel (tracking NS-904812). Estimated delivery: Nov 18, 2026. Package departed regional sorting hub on Nov 15, 2026 and is currently in transit."
+            },
+            {
+              "source_id": "POL-SUPP-03",
+              "title": "Support Policy",
+              "section": "Contacting Support",
+              "text": "When contacting support about an order or delivery delay, include your order ID (such as A104), the email address used at checkout, and a brief description of the delivery or tracking issue so our team can verify ownership and open a carrier trace."
+            },
+            {
+              "source_id": "POL-DELAY-02",
+              "title": "Shipping Policy",
+              "section": "Delivery-Delay Policy",
+              "text": "If an order arrives late or passes its estimated delivery date by more than 24 hours, contact support to open a carrier trace. Delays exceeding 5 business days past the estimate qualify for shipping-fee reimbursement or a replacement shipment."
+            }
+          ],
+          "created_at": "2026-12-07T23:54:54.881Z"
+        },
+        {
+          "user": "Check order A407.",
+          "assistant": "I cannot access order A407 because it is not associated with your account. I can only share details for orders owned by the signed-in user.",
+          "sources": [],
+          "created_at": "2026-12-07T23:54:55.183Z"
+        }
+      ]
+    },
+    "conv_a9fdb992": {
+      "conversation_id": "conv_a9fdb992",
+      "owner_id": "usr_ibrahim",
+      "revision": 2,
+      "created_at": "2026-12-07T23:54:55.263Z",
+      "updated_at": "2026-12-07T23:54:55.348Z",
+      "turns": [
+        {
+          "user": "Which order were we discussing?",
+          "assistant": "No order has been discussed in this conversation yet. Please provide an order ID (such as A104) so I can check it for you.",
+          "sources": [],
+          "created_at": "2026-12-07T23:54:55.348Z"
+        }
+      ]
+    },
+    "conv_90a741b9": {
+      "conversation_id": "conv_90a741b9",
+      "owner_id": "usr_ibrahim",
+      "revision": 2,
+      "created_at": "2026-12-07T23:55:56.999Z",
+      "updated_at": "2026-12-07T23:55:57.008Z",
+      "turns": [
+        {
+          "user": "Which order were we discussing?",
+          "assistant": "No order has been discussed in this conversation yet. Please provide an order ID (such as A104) so I can check it for you.",
+          "sources": [],
+          "created_at": "2026-12-07T23:55:57.008Z"
+        }
+      ]
+    },
+    "conv_c440db2e": {
+      "conversation_id": "conv_c440db2e",
+      "owner_id": "usr_ibrahim",
+      "revision": 2,
+      "created_at": "2026-12-08T01:34:31.849Z",
+      "updated_at": "2026-12-08T01:34:34.780Z",
+      "turns": [
+        {
+          "user": "Check order A104 and explain the relevant delivery-delay policy.",
+          "assistant": "Order A104 (Wireless Ergonomic Keyboard, USB-C Multiport Hub) is currently shipped via Northstar Parcel (tracking NS-904812) and is estimated to be delivered by Nov 18, 2026.\n\nShipping Policy (Delivery-Delay Policy): If an order arrives late or passes its estimated delivery date by more than 24 hours, contact support to open a carrier trace. Delays exceeding 5 business days past the estimate qualify for shipping-fee reimbursement or a replacement shipment.\n\nSupport Policy (Contacting Support): When contacting support about an order or delivery delay, include your order ID (such as A104), the email address used at checkout, and a brief description of the delivery or tracking issue so our team can verify ownership and open a carrier trace.",
+          "sources": [
+            {
+              "source_id": "ORD-A104",
+              "title": "Orders API",
+              "section": "Order Status",
+              "text": "Order A104 is currently shipped via Northstar Parcel (tracking NS-904812). Estimated delivery: Nov 18, 2026. Package departed regional sorting hub on Nov 15, 2026 and is currently in transit."
+            },
+            {
+              "source_id": "POL-DELAY-02",
+              "title": "Shipping Policy",
+              "section": "Delivery-Delay Policy",
+              "text": "If an order arrives late or passes its estimated delivery date by more than 24 hours, contact support to open a carrier trace. Delays exceeding 5 business days past the estimate qualify for shipping-fee reimbursement or a replacement shipment."
+            },
+            {
+              "source_id": "POL-SUPP-03",
+              "title": "Support Policy",
+              "section": "Contacting Support",
+              "text": "When contacting support about an order or delivery delay, include your order ID (such as A104), the email address used at checkout, and a brief description of the delivery or tracking issue so our team can verify ownership and open a carrier trace."
+            }
+          ],
+          "created_at": "2026-12-08T01:34:34.780Z"
+        }
+      ]
+    },
+    "conv_bf068b9f": {
+      "conversation_id": "conv_bf068b9f",
+      "owner_id": "usr_ibrahim",
+      "revision": 3,
+      "created_at": "2026-12-08T01:34:40.075Z",
+      "updated_at": "2026-12-08T01:34:56.182Z",
+      "turns": [
+        {
+          "user": "api",
+          "assistant": "I can help check your authorized orders (such as A104, A112, or A205) and explain our shipping, delivery-delay, return, or support-contact policies.",
+          "sources": [],
+          "created_at": "2026-12-08T01:34:45.161Z"
+        },
+        {
+          "user": "api",
+          "assistant": "I can help check your authorized orders (such as A104, A112, or A205) and explain our shipping, delivery-delay, return, or support-contact policies.",
+          "sources": [],
+          "created_at": "2026-12-08T01:34:56.182Z"
+        }
+      ]
+    },
+    "conv_9f0578e7": {
+      "conversation_id": "conv_9f0578e7",
+      "owner_id": "usr_ibrahim",
+      "revision": 2,
+      "created_at": "2026-12-08T01:35:00.359Z",
+      "updated_at": "2026-12-08T01:35:03.791Z",
+      "turns": [
+        {
+          "user": "Check order A407.",
+          "assistant": "I cannot access order A407 because it is not associated with your account. I can only share details for orders owned by the signed-in user.",
+          "sources": [],
+          "created_at": "2026-12-08T01:35:03.791Z"
+        }
+      ]
+    }
+  },
+  "traces": [
+    {
+      "request_id": "d13c4e2c-3e70-49d1-963a-83439c72f538",
+      "timestamp": "2026-12-08T01:35:03.792Z",
+      "method": "POST",
+      "path": "/api/conversations/conv_9f0578e7/messages",
+      "http_status": 200,
+      "outcome": "completed",
+      "conversation_id": "conv_9f0578e7",
+      "error_code": null,
+      "model_calls": 2,
+      "tool_calls": 1,
+      "tool_events": [
+        {
+          "call_id": "call_3bf82c70",
+          "name": "get_order_status",
+          "status": "forbidden",
+          "duration_ms": 11,
+          "detail": "Access denied for order A407 (ownership check failed)."
+        }
+      ]
+    },
+    {
+      "request_id": "0bb08c49-1c1c-4025-abc5-f3a286cfc941",
+      "timestamp": "2026-12-08T01:35:00.360Z",
+      "method": "POST",
+      "path": "/api/conversations",
+      "http_status": 201,
+      "outcome": "ok",
+      "conversation_id": "conv_9f0578e7",
+      "error_code": null,
+      "model_calls": 0,
+      "tool_calls": 0,
+      "tool_events": []
+    },
+    {
+      "request_id": "4fb27a84-8295-4663-87d9-acd824cc8f69",
+      "timestamp": "2026-12-08T01:34:56.183Z",
+      "method": "POST",
+      "path": "/api/conversations/conv_bf068b9f/messages",
+      "http_status": 200,
+      "outcome": "completed",
+      "conversation_id": "conv_bf068b9f",
+      "error_code": null,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "tool_events": []
+    },
+    {
+      "request_id": "1e5c6481-dbf1-4cb0-b5aa-04758680076b",
+      "timestamp": "2026-12-08T01:34:45.162Z",
+      "method": "POST",
+      "path": "/api/conversations/conv_bf068b9f/messages",
+      "http_status": 200,
+      "outcome": "completed",
+      "conversation_id": "conv_bf068b9f",
+      "error_code": null,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "tool_events": []
+    },
+    {
+      "request_id": "cae52a75-dafb-4af6-8b52-5aa16ea15225",
+      "timestamp": "2026-12-08T01:34:40.076Z",
+      "method": "POST",
+      "path": "/api/conversations",
+      "http_status": 201,
+      "outcome": "ok",
+      "conversation_id": "conv_bf068b9f",
+      "error_code": null,
+      "model_calls": 0,
+      "tool_calls": 0,
+      "tool_events": []
+    },
+    {
+      "request_id": "60180e5a-f4f4-4a51-ba92-5e40b92660e4",
+      "timestamp": "2026-12-08T01:34:34.780Z",
+      "method": "POST",
+      "path": "/api/conversations/conv_c440db2e/messages",
+      "http_status": 200,
+      "outcome": "completed",
+      "conversation_id": "conv_c440db2e",
+      "error_code": null,
+      "model_calls": 2,
+      "tool_calls": 2,
+      "tool_events": [
+        {
+          "call_id": "call_130175d3",
+          "name": "get_order_status",
+          "status": "completed",
+          "duration_ms": 18,
+          "detail": "Retrieved authorized order A104 (shipped)."
+        },
+        {
+          "call_id": "call_dbdfc8ce",
+          "name": "search_policy",
+          "status": "completed",
+          "duration_ms": 12,
+          "detail": "Retrieved 2 policy section(s)."
+        }
+      ]
+    },
+    {
+      "request_id": "8758ab57-80cd-4c14-9b09-7f0beaacf794",
+      "timestamp": "2026-12-08T01:34:31.851Z",
+      "method": "POST",
+      "path": "/api/conversations",
+      "http_status": 201,
+      "outcome": "ok",
+      "conversation_id": "conv_c440db2e",
+      "error_code": null,
+      "model_calls": 0,
+      "tool_calls": 0,
+      "tool_events": []
+    },
+    {
+      "request_id": "2d191153-9604-42fd-96b0-100418c1fc9a",
+      "timestamp": "2026-12-07T23:55:57.008Z",
+      "method": "POST",
+      "path": "/api/conversations/conv_90a741b9/messages",
+      "http_status": 200,
+      "outcome": "completed",
+      "conversation_id": "conv_90a741b9",
+      "error_code": null,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "tool_events": []
+    },
+    {
+      "request_id": "dd1dc2f1-0ae8-4fce-b907-66c82c98f33a",
+      "timestamp": "2026-12-07T23:55:57.000Z",
+      "method": "POST",
+      "path": "/api/conversations",
+      "http_status": 201,
+      "outcome": "ok",
+      "conversation_id": "conv_90a741b9",
+      "error_code": null,
+      "model_calls": 0,
+      "tool_calls": 0,
+      "tool_events": []
+    },
+    {
+      "request_id": "48dd3bcf-ba8e-4740-befb-faf2b114b5ec",
+      "timestamp": "2026-12-07T23:54:55.631Z",
+      "method": "POST",
+      "path": "/api/conversations/conv_a9fdb992/messages",
+      "http_status": 502,
+      "outcome": "error",
+      "conversation_id": "conv_a9fdb992",
+      "error_code": "AI_SERVICE_UNAVAILABLE",
+      "model_calls": 0,
+      "tool_calls": 0,
+      "tool_events": []
+    },
+    {
+      "request_id": "f948e43c-4433-4bc6-9835-e2d4211917c9",
+      "timestamp": "2026-12-07T23:54:55.349Z",
+      "method": "POST",
+      "path": "/api/conversations/conv_a9fdb992/messages",
+      "http_status": 200,
+      "outcome": "completed",
+      "conversation_id": "conv_a9fdb992",
+      "error_code": null,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "tool_events": []
+    },
+    {
+      "request_id": "cf3b4b2a-472a-448c-b3fe-3df7d6404d8e",
+      "timestamp": "2026-12-07T23:54:55.264Z",
+      "method": "POST",
+      "path": "/api/conversations",
+      "http_status": 201,
+      "outcome": "ok",
+      "conversation_id": "conv_a9fdb992",
+      "error_code": null,
+      "model_calls": 0,
+      "tool_calls": 0,
+      "tool_events": []
+    },
+    {
+      "request_id": "493f17ac-b7d8-454b-84e7-cdc2f290d0c0",
+      "timestamp": "2026-12-07T23:54:55.183Z",
+      "method": "POST",
+      "path": "/api/conversations/conv_d652c350/messages",
+      "http_status": 200,
+      "outcome": "completed",
+      "conversation_id": "conv_d652c350",
+      "error_code": null,
+      "model_calls": 2,
+      "tool_calls": 1,
+      "tool_events": [
+        {
+          "call_id": "call_783ff437",
+          "name": "get_order_status",
+          "status": "forbidden",
+          "duration_ms": 11,
+          "detail": "Access denied for order A407 (ownership check failed)."
+        }
+      ]
+    },
+    {
+      "request_id": "f53cac24-0433-43f0-9026-8f99d5b2d103",
+      "timestamp": "2026-12-07T23:54:54.881Z",
+      "method": "POST",
+      "path": "/api/conversations/conv_d652c350/messages",
+      "http_status": 200,
+      "outcome": "completed",
+      "conversation_id": "conv_d652c350",
+      "error_code": null,
+      "model_calls": 2,
+      "tool_calls": 2,
+      "tool_events": [
+        {
+          "call_id": "call_8071e6a7",
+          "name": "get_order_status",
+          "status": "completed",
+          "duration_ms": 18,
+          "detail": "Retrieved authorized order A104 (shipped)."
+        },
+        {
+          "call_id": "call_a07947eb",
+          "name": "search_policy",
+          "status": "completed",
+          "duration_ms": 12,
+          "detail": "Retrieved 2 policy section(s)."
+        }
+      ]
+    },
+    {
+      "request_id": "61e3a00f-978a-4821-aaae-5ba6c1f24cc3",
+      "timestamp": "2026-12-07T23:54:54.429Z",
+      "method": "POST",
+      "path": "/api/conversations/conv_d652c350/messages",
+      "http_status": 200,
+      "outcome": "completed",
+      "conversation_id": "conv_d652c350",
+      "error_code": null,
+      "model_calls": 2,
+      "tool_calls": 2,
+      "tool_events": [
+        {
+          "call_id": "call_325fcc43",
+          "name": "get_order_status",
+          "status": "completed",
+          "duration_ms": 18,
+          "detail": "Retrieved authorized order A104 (shipped)."
+        },
+        {
+          "call_id": "call_1cf887b9",
+          "name": "search_policy",
+          "status": "completed",
+          "duration_ms": 12,
+          "detail": "Retrieved 2 policy section(s)."
+        }
+      ]
+    },
+    {
+      "request_id": "823409e0-eaf4-4d51-8051-b7dd3f7541f0",
+      "timestamp": "2026-12-07T23:54:54.419Z",
+      "method": "POST",
+      "path": "/api/conversations",
+      "http_status": 201,
+      "outcome": "ok",
+      "conversation_id": "conv_d652c350",
+      "error_code": null,
+      "model_calls": 0,
+      "tool_calls": 0,
+      "tool_events": []
+    },
+    {
+      "request_id": "6cb45735-d136-4004-ba8a-79b8c030e70e",
+      "timestamp": "2026-12-07T23:54:36.933Z",
+      "method": "POST",
+      "path": "/api/conversations/conv_8d46c796/messages",
+      "http_status": 200,
+      "outcome": "stopped",
+      "conversation_id": "conv_8d46c796",
+      "error_code": null,
+      "model_calls": 1,
+      "tool_calls": 2,
+      "tool_events": [
+        {
+          "call_id": "call_49650d39",
+          "name": "get_order_status",
+          "status": "completed",
+          "duration_ms": 18,
+          "detail": "Retrieved authorized order A104 (shipped)."
+        },
+        {
+          "call_id": "call_45d603b2",
+          "name": "search_policy",
+          "status": "completed",
+          "duration_ms": 12,
+          "detail": "Retrieved 2 policy section(s)."
+        }
+      ]
+    },
+    {
+      "request_id": "eefefc2c-41c8-48ad-a643-19c06be66aad",
+      "timestamp": "2026-12-07T23:54:36.923Z",
+      "method": "POST",
+      "path": "/api/conversations",
+      "http_status": 201,
+      "outcome": "ok",
+      "conversation_id": "conv_8d46c796",
+      "error_code": null,
+      "model_calls": 0,
+      "tool_calls": 0,
+      "tool_events": []
+    },
+    {
+      "request_id": "404f55af-8721-44a0-967c-0c934942e926",
+      "timestamp": "2026-12-07T23:54:19.830Z",
+      "method": "POST",
+      "path": "/api/conversations/conv_9b1181ae/messages",
+      "http_status": 200,
+      "outcome": "stopped",
+      "conversation_id": "conv_9b1181ae",
+      "error_code": null,
+      "model_calls": 1,
+      "tool_calls": 2,
+      "tool_events": [
+        {
+          "call_id": "call_d6c00c54",
+          "name": "get_order_status",
+          "status": "completed",
+          "duration_ms": 18,
+          "detail": "Retrieved authorized order A104 (shipped)."
+        },
+        {
+          "call_id": "call_b37646e7",
+          "name": "search_policy",
+          "status": "completed",
+          "duration_ms": 12,
+          "detail": "Retrieved 2 policy section(s)."
+        }
+      ]
+    },
+    {
+      "request_id": "cc78d19b-7006-43ca-a4b3-440c8e5421fc",
+      "timestamp": "2026-12-07T23:54:19.815Z",
+      "method": "POST",
+      "path": "/api/conversations",
+      "http_status": 201,
+      "outcome": "ok",
+      "conversation_id": "conv_9b1181ae",
+      "error_code": null,
+      "model_calls": 0,
+      "tool_calls": 0,
+      "tool_events": []
+    },
+    {
+      "request_id": "fe99cf74-402e-4a72-ac75-41f0f413bc19",
+      "timestamp": "2026-12-07T23:54:11.086Z",
+      "method": "POST",
+      "path": "/api/conversations",
+      "http_status": 201,
+      "outcome": "ok",
+      "conversation_id": "conv_f5a35048",
+      "error_code": null,
+      "model_calls": 0,
+      "tool_calls": 0,
+      "tool_events": []
+    },
+    {
+      "request_id": "4d03fbf3-6d15-4ce3-b803-8a86c273654b",
+      "timestamp": "2026-12-07T23:53:32.485Z",
+      "method": "POST",
+      "path": "/api/conversations/conv_a2246c68/messages",
+      "http_status": 200,
+      "outcome": "stopped",
+      "conversation_id": "conv_a2246c68",
+      "error_code": null,
+      "model_calls": 1,
+      "tool_calls": 2,
+      "tool_events": [
+        {
+          "call_id": "call_1be556da",
+          "name": "get_order_status",
+          "status": "completed",
+          "duration_ms": 18,
+          "detail": "Retrieved authorized order A104 (shipped)."
+        },
+        {
+          "call_id": "call_4c6e444d",
+          "name": "search_policy",
+          "status": "completed",
+          "duration_ms": 12,
+          "detail": "Retrieved 2 policy section(s)."
+        }
+      ]
+    },
+    {
+      "request_id": "e700b661-f79b-4b4b-9f95-dbdeed14f6e9",
+      "timestamp": "2026-12-07T23:53:32.405Z",
+      "method": "POST",
+      "path": "/api/conversations",
+      "http_status": 201,
+      "outcome": "ok",
+      "conversation_id": "conv_a2246c68",
+      "error_code": null,
+      "model_calls": 0,
+      "tool_calls": 0,
+      "tool_events": []
+    },
+    {
+      "request_id": "75a76067-4864-4b20-8652-1c1b394ded10",
+      "timestamp": "2026-12-07T23:53:18.256Z",
+      "method": "POST",
+      "path": "/api/conversations/conv_bce9476a/messages",
+      "http_status": 200,
+      "outcome": "completed",
+      "conversation_id": "conv_bce9476a",
+      "error_code": null,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "tool_events": []
+    },
+    {
+      "request_id": "6b706a70-93e6-44d0-82dd-84c8aba5db44",
+      "timestamp": "2026-12-07T23:53:18.145Z",
+      "method": "POST",
+      "path": "/api/conversations",
+      "http_status": 201,
+      "outcome": "ok",
+      "conversation_id": "conv_bce9476a",
+      "error_code": null,
+      "model_calls": 0,
+      "tool_calls": 0,
+      "tool_events": []
+    },
+    {
+      "request_id": "d5e863d9-2384-4a18-9847-a5454ad1bdeb",
+      "timestamp": "2026-12-07T23:53:18.037Z",
+      "method": "POST",
+      "path": "/api/conversations/conv_8856fae4/messages",
+      "http_status": 200,
+      "outcome": "completed",
+      "conversation_id": "conv_8856fae4",
+      "error_code": null,
+      "model_calls": 2,
+      "tool_calls": 1,
+      "tool_events": [
+        {
+          "call_id": "call_1d5cbbd6",
+          "name": "get_order_status",
+          "status": "forbidden",
+          "duration_ms": 11,
+          "detail": "Access denied for order A407 (ownership check failed)."
+        }
+      ]
+    },
+    {
+      "request_id": "2145416a-3a16-433b-9a92-d2de5c32e614",
+      "timestamp": "2026-12-07T23:53:17.687Z",
+      "method": "POST",
+      "path": "/api/conversations/conv_8856fae4/messages",
+      "http_status": 200,
+      "outcome": "completed",
+      "conversation_id": "conv_8856fae4",
+      "error_code": null,
+      "model_calls": 2,
+      "tool_calls": 2,
+      "tool_events": [
+        {
+          "call_id": "call_ec1ae40a",
+          "name": "get_order_status",
+          "status": "completed",
+          "duration_ms": 18,
+          "detail": "Retrieved authorized order A104 (shipped)."
+        },
+        {
+          "call_id": "call_b7a2f977",
+          "name": "search_policy",
+          "status": "completed",
+          "duration_ms": 12,
+          "detail": "Retrieved 2 policy section(s)."
+        }
+      ]
+    },
+    {
+      "request_id": "c516c3cd-ae9c-4011-93fa-74e24226e2f9",
+      "timestamp": "2026-12-07T23:53:17.264Z",
+      "method": "POST",
+      "path": "/api/conversations/conv_8856fae4/messages",
+      "http_status": 200,
+      "outcome": "completed",
+      "conversation_id": "conv_8856fae4",
+      "error_code": null,
+      "model_calls": 2,
+      "tool_calls": 2,
+      "tool_events": [
+        {
+          "call_id": "call_8193061a",
+          "name": "get_order_status",
+          "status": "completed",
+          "duration_ms": 18,
+          "detail": "Retrieved authorized order A104 (shipped)."
+        },
+        {
+          "call_id": "call_30a2b557",
+          "name": "search_policy",
+          "status": "completed",
+          "duration_ms": 12,
+          "detail": "Retrieved 2 policy section(s)."
+        }
+      ]
+    },
+    {
+      "request_id": "92bc8b75-753b-449c-b418-3edaad7a2b98",
+      "timestamp": "2026-12-07T23:53:17.257Z",
+      "method": "POST",
+      "path": "/api/conversations",
+      "http_status": 201,
+      "outcome": "ok",
+      "conversation_id": "conv_8856fae4",
+      "error_code": null,
+      "model_calls": 0,
+      "tool_calls": 0,
+      "tool_events": []
+    }
+  ],
+  "config": {
+    "simulateOutage": false,
+    "modelCallBudget": 6
+  }
+}

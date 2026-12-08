@@ -1,0 +1,6 @@
+{
+  "name": "React API Fetch Exercise",
+  "description": "React class components PostList and UsersList fetching and rendering API data across Parts I, II, and III.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
