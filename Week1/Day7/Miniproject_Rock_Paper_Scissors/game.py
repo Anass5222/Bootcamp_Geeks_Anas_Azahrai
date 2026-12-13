@@ -2,6 +2,8 @@ import random
 
 
 class Game:
+    
+
     ITEMS = ["rock", "paper", "scissors"]
 
     def get_user_item(self):
@@ -26,11 +28,20 @@ class Game:
         else:
             return "loss"
 
-    def play(self):
-        user_item = self.get_user_item()
-        computer_item = self.get_computer_item()
-        result = self.get_game_result(user_item, computer_item)
+def play(self):
+          
+          user_item = self.get_user_item()
+          computer_item = self.get_computer_item()
+          result = self.get_game_result(user_item, computer_item)
 
-        messages = {"win": "You win!", "loss": "You lose!", "draw": "You drew!"}
-        print(f"You selected {user_item}. The computer selected {computer_item}. {messages[result]}")
-        return result
+          print("You selected " + user_item + ".")
+          print("The computer selected " + computer_item + ".")
+          if result == "win":
+            print("You win!")
+          elif result == "loss":
+            print("You lose!")
+          else:
+            print("You drew!")
+          return result
+
+        
